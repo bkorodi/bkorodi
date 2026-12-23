@@ -1,4 +1,14 @@
-## Hi there 👋
+I'm a physics PhD researcher at The Ohio State University, working on heavy-ion data analysis with the STAR Collaboration. Alongside my doctoral work, I build independent projects on LLM evaluation and post-training.
+
+### Projects
+
+**[HEP Agent Bench](https://github.com/bkorodi/hep-agent-bench)**: 17 LLM agents tested on 13 particle physics analysis tasks. Every model delivered complete analyses, but 11 of the 17 earned less than 60% of the points for detecting hidden effects in the data.
+
+**[Qwen3.5-2B physics post-training](https://github.com/bkorodi/ugphysics-qwen-posttraining)**: single-GPU fine-tuning with LoRA, SFT, and GRPO. SFT raised MATH500 accuracy from 57% to 77% and ARC-Challenge from 75% to 89%. Adapters and training corpus are on [Hugging Face](https://huggingface.co/bkorodi).
+
+### Links
+
+[LinkedIn](https://www.linkedin.com/in/balazskorodi/) · [Hugging Face](https://huggingface.co/bkorodi)
 
 <!--
 **bkorodi/bkorodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
